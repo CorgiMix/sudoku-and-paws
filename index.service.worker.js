@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796120981|6889399';
+const CACHE_VERSION = '1796133699|5846601';
 /** @type {string} */
 const CACHE_PREFIX = 'Games and Paws-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
